@@ -1,0 +1,27 @@
+{
+  "evt": "image-metadata-package",
+  "schema": "evt-image-metadata/1",
+  "title": "Landauer floor on semantic work",
+  "creator": "Igor Holt / Kovach Enterprises / Genesis Conductor",
+  "copyright": "Kovach Enterprises / Genesis Conductor. All rights reserved.",
+  "alt_text": "Three-panel diagram of Landauer's heat floor, a shrinking accelerator power margin, and residual entropy rising with junction temperature.",
+  "description": "Publication figure of the energy floor on semantic work. Panel 1 states Landauer's bound Q_diss >= k_B T ln 2 * Delta S. Panel 2 splits P_cap into leakage and dynamic margin and writes the ceiling on Delta H_sem. Panel 3 shows residual entropy rising with junction temperature and the minimum power for a deterministic prediction. Caption: communication imports entropy already paid for elsewhere.",
+  "keywords": [
+    "Landauer principle",
+    "semantic decrystallization",
+    "uncertainty reduction",
+    "thermal stress",
+    "power cap",
+    "leakage",
+    "communication",
+    "thermodynamic bound",
+    "Genesis Conductor",
+    "intrinsic pursuit",
+    "human-AI hybridization"
+  ],
+  "processed_image_path": "/workspace/artifacts/landauer-semantic-floor.jpg",
+  "dimensions": [1168, 784],
+  "embedded": ["EXIF ImageDescription", "EXIF Artist", "EXIF Copyright", "EXIF UserComment", "XPTitle", "XPKeywords", "XMP dc:title", "XMP dc:creator", "XMP dc:description", "XMP dc:subject", "XMP dc:rights"],
+  "shatter_test": "pass",
+  "objective_link": "intrinsic pursuit of the energy floor on uncertainty reduction; hybridization of silicon and synaptic constraints"
+}
